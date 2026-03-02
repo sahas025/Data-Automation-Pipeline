@@ -2,7 +2,7 @@ import pandas as pd
 import os
 from datetime import datetime
 
-input_file = os.path.join('../data/raw/raw_sales_data.csv')
+input_file = os.path.join('../data/raw/sample_raw_data.csv')
 clean_output = os.path.join('../data/processed/cleaned_sales_report.csv')
 error_output = os.path.join('../data/processed/validation_issues.csv')
 

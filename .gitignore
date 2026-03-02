@@ -4,7 +4,7 @@ __pycache__/
 *.so
 .Python
 
-data/raw/*.csv
+data/raw/raw_sales_data.csv
 data/processed/*.csv
 
 .DS_Store
