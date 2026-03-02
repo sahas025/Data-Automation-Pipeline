@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+data/raw/*.csv
+data/processed/*.csv
+
+.DS_Store
+Thumbs.db
